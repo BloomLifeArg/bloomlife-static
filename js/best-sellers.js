@@ -49,7 +49,7 @@ function sinCordyceps(){
     if (h3) h3.textContent = 'Glow your Mind — los tres, juntos.';
     if (pp) pp.textContent = 'Melena de León + Tremella + Ashwagandha. Un mes completo de suplementación integral.';
     var pr = fd.querySelector('.fullday-price');
-    if (pr) pr.innerHTML = '$207.765 <small>o $196.830 con suscripción</small>';
+    if (pr) pr.innerHTML = '$226.575 <small>o $214.650 con suscripción</small>';
     var bt = fd.querySelector('.btn-full');
     if (bt) bt.setAttribute('href', 'https://www.bloomlife.co/productos/glowyourmindgummies/?utm_source=meta&utm_medium=paid_social&utm_campaign=gummies-landing&utm_content=glow-your-mind');
   }
