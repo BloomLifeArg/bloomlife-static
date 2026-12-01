@@ -228,6 +228,59 @@
 .blp-dev{--acc:#608B71}
 .blp-con{--acc:#003845}
 
+/* ───────── Quiénes somos (.blp-qs): foto, reel, manifiesto, mosaico ─────────
+   Las fotos van como <img> con width/height (sobreviven al sanitizador). El
+   <video> no sobrevive: el content trae un <a class="bli-reel"> con el poster
+   adentro y href al mp4; paginas-institucionales.js lo cambia por el <video>. */
+.blp-qs{--acc:#608B71}
+.bli-ph{display:block;width:100%;height:auto;border-radius:18px;background:var(--line)}
+.bli-hero-ph{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.bli-hero-ph .bli-ph{border-radius:22px}
+.bli-cap{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:12px;letter-spacing:.02em}
+.bli-white .bli-cap,.bli-sand .bli-cap{color:var(--muted)}
+.bli-dark{background:var(--dark);color:var(--w);padding:96px 0}
+.bli-dark .blp-h2{color:var(--w)}
+.bli-dark .blp-eyebrow{color:var(--gold)}
+.bli-dark .bli-prose>div{color:rgba(255,255,255,.8)}
+.bli-dark .bli-prose b{color:var(--w)}
+.bli-reel-grid{display:grid;grid-template-columns:1fr 360px;gap:72px;align-items:center}
+.bli-reel{display:block;position:relative;width:100%;max-width:360px;border-radius:22px;overflow:hidden;
+ background:#00242d;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.bli-reel img,.bli-reel video{display:block;width:100%;height:auto}
+.bli-reel-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;
+ background:rgba(255,255,255,.92);box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s ease}
+.bli-reel-play::after{content:"";position:absolute;left:27px;top:22px;border-style:solid;border-width:12px 0 12px 19px;
+ border-color:transparent transparent transparent var(--dark)}
+.bli-reel:hover .bli-reel-play{transform:scale(1.06)}
+.bli-reel-snd{position:absolute;right:12px;bottom:12px;border:0;border-radius:999px;background:rgba(0,0,0,.55);
+ color:#fff;font:600 11px var(--ui);letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;cursor:pointer}
+.bli-reel-snd:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bli-mani{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.bli-mani-l{border-top:1px solid var(--line);margin-top:30px}
+.bli-mani-l>div{font-family:var(--ed);font-size:clamp(20px,2.1vw,26px);line-height:1.4;color:var(--dark);
+ padding:16px 0;border-bottom:1px solid var(--line)}
+.bli-mani-l>div:last-child{font-style:italic;color:#8A6A2A}
+.bli-mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;margin-bottom:56px}
+.bli-mosaic .bli-wide{grid-column:span 2;position:relative}
+/* la foto ancha no define el alto de la fila: lo definen las verticales 4:5 */
+.bli-mosaic .bli-wide .bli-ph{position:absolute;top:0;left:0;width:100%;height:100%!important;object-fit:cover}
+.bli-team-note{font-weight:300;font-size:15px;color:var(--muted);margin-top:22px;max-width:70ch;line-height:1.6}
+@media (max-width:900px){
+ .bli-hero-ph,.bli-reel-grid,.bli-mani{grid-template-columns:1fr;gap:40px}
+ .bli-reel{margin:0 auto}
+ .bli-mani .bli-ph{max-width:420px}
+ .bli-mosaic{grid-template-columns:1fr 1fr 1fr}
+ .bli-mosaic .bli-wide{grid-column:span 3}
+ .bli-mosaic .bli-wide .bli-ph{position:static;height:auto!important}
+}
+@media (max-width:640px){
+ .bli-dark{padding:60px 0}
+ .bli-mosaic{grid-template-columns:1fr 1fr;gap:10px;margin-top:34px;margin-bottom:40px}
+ .bli-mosaic .bli-wide{grid-column:span 2}
+ .bli-ph{border-radius:14px}
+ .bli-reel{max-width:300px}
+}
+
 /* ───────── responsive ───────── */
 @media (max-width:900px){
  .bli-hero-grid{grid-template-columns:1fr;gap:34px}

@@ -261,11 +261,46 @@
     sec.style.display = 'none';
   }
 
+  // Quiénes somos: la API borra <video>; el content trae <a class="bli-reel" href="…mp4">
+  // con el poster adentro. Se cambia por un <video> mudo que corre solo cuando se ve.
+  function reel() {
+    var a = d.querySelector('a.bli-reel');
+    if (!a) return;
+    var img = a.querySelector('img');
+    var box = el('div', 'bli-reel');
+    var v = d.createElement('video');
+    v.muted = true; v.setAttribute('muted', '');
+    v.playsInline = true; v.setAttribute('playsinline', '');
+    v.loop = true; v.preload = 'none';
+    v.setAttribute('width', '540'); v.setAttribute('height', '960');
+    if (img) { v.poster = img.src; v.setAttribute('aria-label', img.alt || 'Video'); }
+    v.src = a.getAttribute('href');
+    box.appendChild(v);
+    var b = d.createElement('button');
+    b.type = 'button'; b.className = 'bli-reel-snd'; b.textContent = 'Activar sonido';
+    b.addEventListener('click', function () {
+      v.muted = !v.muted;
+      b.textContent = v.muted ? 'Activar sonido' : 'Silenciar';
+      if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    });
+    box.appendChild(b);
+    a.parentNode.replaceChild(box, a);
+    var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (quieto || !('IntersectionObserver' in window)) { v.controls = true; return; }
+    new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+        else v.pause();
+      });
+    }, { threshold: 0.4 }).observe(v);
+  }
+
   function init() {
     try { acordeon(); } catch (e) {}
     try { buscador(); } catch (e) {}
     try { chips(); } catch (e) {}
     try { contacto(); } catch (e) {}
+    try { reel(); } catch (e) {}
     if (typeof window.blpDone === 'function') window.blpDone();
     // deep link (#suscripciones, #envios…): el navegador saltó con todo abierto y
     // después el acordeón plegó; recolocar sobre la sección ya plegada
