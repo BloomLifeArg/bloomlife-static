@@ -261,10 +261,25 @@
     document.head.appendChild(s);
   }
 
+  /* Reseñas de Revie (app NubeSDK) en carruseles: cada reseña es un <button> dentro del track
+   * `#revie-…-carouseltrack` y NO tiene link al producto, sólo su nombre como texto. Se esconde
+   * la reseña entera si nombra un producto dado de baja (2026-12-01: una de Cordyceps en el home). */
+  var NOMBRES_BAJA = /cordyceps|glory gummies|full day stack|all day (stack|mix)|glow & go|fresh flow|high performance|go strong|steady energy|glow & energy|ultimate balance combo/i;
+  function resenasRevie() {
+    var tracks = document.querySelectorAll('[id$="carouseltrack"]');
+    for (var i = 0; i < tracks.length; i++) {
+      var r = tracks[i].querySelectorAll('button');
+      for (var j = 0; j < r.length; j++) {
+        if (r[j].style.display !== 'none' && NOMBRES_BAJA.test(r[j].textContent || '')) r[j].style.display = 'none';
+      }
+    }
+  }
+
   var pendiente = false;
   function ciclo() {
     pendiente = false;
     try { barrer(); aviso(); } catch (e) {}
+    try { resenasRevie(); } catch (e) {}
   }
   function programar() {
     if (pendiente) return;
