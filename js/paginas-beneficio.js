@@ -1,6 +1,6 @@
 /* Páginas de beneficio — /foco/ /calma/ /energia/ /descanso/ /piel/
  * y páginas institucionales — /suscripciones/ /preguntas-frecuentes/
- * /politica-de-devolucion/ /contacto/
+ * /politica-de-devolucion/ /contacto/ /quienes-somos/
  *
  * El seal ya pintó el guard `#blp-guard` antes del primer paint y sólo en
  * esos paths (`.blp{visibility:hidden}`; en /contacto/, que no tiene .blp
@@ -32,7 +32,7 @@
     // versión vieja (jsDelivr la cachea), pero es mejor que quedarse sin hoja.
     : 'https://cdn.jsdelivr.net/gh/BloomLifeArg/bloomlife-static@main';
 
-  var INST = /^\/(suscripciones|preguntas-frecuentes|politica-de-devolucion|contacto)\/?$/
+  var INST = /^\/(suscripciones|preguntas-frecuentes|politica-de-devolucion|contacto|quienes-somos)\/?$/
     .test(location.pathname);
   var FINDER = /^\/que-suplemento-es-para-vos\/?$/.test(location.pathname);
   var MISUS = /^\/mi-suscripcion\/?$/.test(location.pathname);
