@@ -30,26 +30,12 @@
   /* ── Qué ítems arrastran la preventa ─────────────────────────────────── */
 
   // FULL: el ítem entero es Ashwagandha Gummies. No hay "resto del combo" disponible.
-  var FULL = {
-    281944575: 1, // Ashwagandha | Anti-Estrés & Calma | Gummies
-    286699791: 1  // Hormonal Balance Combo | Ashwagandha Gummies x 3 meses
-  };
+  var FULL = {}; // preventa Ashwagandha Gummies dada de baja el 2026-12-03 (ids previos en git)
 
   // PARCIAL: combos que incluyen Ashwagandha Gummies junto a otros componentes que
   // sí están disponibles. Cruzados contra COMBO_COMPONENTES del proxy (SKU
   // ASHWAGANDHAGUMMIES), no contra el nombre del producto.
-  var PARCIAL = {
-    294585978: 1, // Deep Sleep Combo | Ashwagandha + Reishi
-    305609431: 1, // Bye Bye Anxiety Combo | Ashwagandha + Melena de León | Gummies
-    332298698: 1, // Clear Mind Combo | Melena de León + Reishi + Ashwagandha
-    339648634: 1, // Glow your Mind Combo | Tremella + Melena de León + Ashwagandha
-    349316562: 1, // Glow & Regulate Combo | Tremella y Ashwagandha
-    357970722: 1, // Menopause Balance Combo | Ashwagandha + Melena de León + Reishi
-    370942354: 1, // Ultimate Glow Balance Combo | Melena de León + Ashwagandha + Reishi + Tremella
-    380224437: 1  // Calm & Glow Combo | Tremella + Ashwagandha + Reishi | Gummies
-    // Fuera: los que llevan Cordyceps (dados de baja, la web no los vende) y los de
-    // Ashwagandha en cápsulas. Cruzado por SKU (ASHG…), no por nombre.
-  };
+  var PARCIAL = {}; // preventa Ashwagandha Gummies dada de baja el 2026-12-03 (ids previos en git)
 
   // Melena de León CÁPSULAS (2026-11-16). Cruzado por SKU (MELENACAPSULAS / MELC…).
   // Fuera: All Day Mix (lleva Cordyceps, dado de baja) y los combos ocultos.
