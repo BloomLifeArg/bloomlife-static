@@ -60,7 +60,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Foco y Claridad</g:custom_label_2>
       <g:gtin>198168678299</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>REISHIGUMMIES</g:id>
@@ -117,7 +117,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Descanso Profundo</g:custom_label_2>
       <g:gtin>198168821800</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHWAGANDHACAPSULAS</g:id>
@@ -176,7 +176,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Calma y Equilibrio</g:custom_label_2>
       <g:gtin>198168475485</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELENAGUMMIES</g:id>
@@ -234,7 +234,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Foco y Claridad</g:custom_label_2>
       <g:gtin>199284984523</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELGX3</g:id>
@@ -295,7 +295,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>MELGX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHCX3</g:id>
@@ -355,7 +355,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHCX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>REIGX3</g:id>
@@ -416,7 +416,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>REIGX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHCMELC</g:id>
@@ -470,7 +470,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>ASHCMELC</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHWAGANDHAGUMMIES</g:id>
@@ -530,7 +530,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Calma y Equilibrio</g:custom_label_2>
       <g:gtin>698746863197</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGX3</g:id>
@@ -592,7 +592,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHGX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELCX3</g:id>
@@ -654,7 +654,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>MELCX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGREIG</g:id>
@@ -703,7 +703,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>ASHGREIG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELGREIG</g:id>
@@ -754,7 +754,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>MELGREIG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGMELG</g:id>
@@ -806,7 +806,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>ASHGMELG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>TREMELLAGUMMIES</g:id>
@@ -869,7 +869,7 @@
       <g:custom_label_1>Simple</g:custom_label_1>
       <g:custom_label_2>Piel e Hidratación</g:custom_label_2>
       <g:gtin>199874760599</g:gtin>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>REIGTREG</g:id>
@@ -916,7 +916,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>REIGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>TREGX3</g:id>
@@ -979,7 +979,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>TREGX3</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGMELGREIGOLD</g:id>
@@ -1028,7 +1028,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHGMELGREIGOLD</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGMELGTREG</g:id>
@@ -1075,7 +1075,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHGMELGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELGREIGTREG</g:id>
@@ -1121,7 +1121,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>MELGREIGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGTREG</g:id>
@@ -1175,7 +1175,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>ASHGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHCMELCREIGTREG</g:id>
@@ -1227,7 +1227,7 @@
       <g:sale_price>302100.00 ARS</g:sale_price>
       <g:mpn>ASHCMELCREIGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGMELGREIG</g:id>
@@ -1273,7 +1273,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHGMELGREIG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>MELGTREG</g:id>
@@ -1318,7 +1318,7 @@
       <g:sale_price>151050.00 ARS</g:sale_price>
       <g:mpn>MELGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>40866.90 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGMELGREIGTREG</g:id>
@@ -1364,7 +1364,7 @@
       <g:sale_price>302100.00 ARS</g:sale_price>
       <g:mpn>ASHGMELGREIGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
     <item>
       <g:id>ASHGREIGTREG</g:id>
@@ -1408,7 +1408,7 @@
       <g:sale_price>226575.00 ARS</g:sale_price>
       <g:mpn>ASHGREIGTREG</g:mpn>
       <g:is_bundle>yes</g:is_bundle>
-      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>20</g:max_transit_time></g:shipping>
+      <g:shipping><g:country>AR</g:country><g:price>0.00 ARS</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>0</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>22</g:max_transit_time></g:shipping>
     </item>
   </channel>
 </rss>
