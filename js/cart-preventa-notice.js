@@ -39,14 +39,8 @@
 
   // Melena de León CÁPSULAS (2026-11-16). Cruzado por SKU (MELENACAPSULAS / MELC…).
   // Fuera: All Day Mix (lleva Cordyceps, dado de baja) y los combos ocultos.
-  var FULL_MELC = {
-    221344275: 1, // Melena de León · Foco y Claridad · Cápsulas
-    286700321: 1  // Melena de León Cápsulas x3 meses
-  };
-  var PARCIAL_MELC = {
-    279852999: 1, // Bye Bye Anxiety Combo | Ashwagandha + Melena de León | Cápsulas
-    356749974: 1  // Ultimate Balance Mix | Melena de León + Ashwagandha + Reishi + Tremella
-  };
+  var FULL_MELC = {}; // preventa Melena de León Cápsulas dada de baja el 2026-12-04 (ids previos en git)
+  var PARCIAL_MELC = {}; // preventa Melena de León Cápsulas dada de baja el 2026-12-04 (ids previos en git)
   var ASHG = 'Ashwagandha Gummies', MELC = 'Melena de León Cápsulas';
 
   // Red de seguridad por si TN cambiara el `data-store`: el handle del producto
