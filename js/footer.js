@@ -10,7 +10,8 @@
  * retoques de DOM mínimos e idempotentes:
  *   - clases de grupo en los bloques del .container (.blf-social, .blf-nav,
  *     .blf-news, .blf-contact, .blf-logos, .blf-seal, .blf-powered)
- *   - eyebrow "Seguinos" antes de los íconos de RRSS
+ *   - eyebrow "Seguinos" antes de los íconos de RRSS, y el ícono de LinkedIn
+ *     (Tienda Nube no tiene campo para esa red) al final de los nativos
  *   - título editorial antes del .js-newsletter (FUERA del <form>)
  *   - en cada .contact-link: ícono (símbolos <use> del propio tema) + label,
  *     y el número de WhatsApp formateado en un span visible; el texto crudo
@@ -96,6 +97,34 @@
     addClass(a, 'blf-chip');
   }
 
+  // LinkedIn: Tienda Nube no tiene campo para esta red en "Redes sociales" del admin,
+  // así que se suma acá, con el mismo formato que los íconos nativos (pedido de Sergio
+  // 2026-12-08). Si algún día el tema lo trae, no se duplica.
+  var LINKEDIN = 'https://www.linkedin.com/company/bloomlifearg';
+  function sumarLinkedin(bloque) {
+    if (bloque.querySelector('a[href*="linkedin.com"]')) return;
+    var nativos = bloque.querySelectorAll('a.social-icon');
+    if (!nativos.length) return;
+    var a = el('a', 'social-icon');
+    a.setAttribute('href', LINKEDIN);
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+    a.setAttribute('aria-label', 'linkedin Bloom Life');
+    var s = d.createElementNS(SVGNS, 'svg');
+    s.setAttribute('class', 'icon-inline icon-lg');
+    s.setAttribute('viewBox', '0 -32 448 512');
+    s.setAttribute('aria-hidden', 'true');
+    s.setAttribute('focusable', 'false');
+    var p = d.createElementNS(SVGNS, 'path');
+    p.setAttribute('d', 'M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 1 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 77.2V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z');
+    s.appendChild(p);
+    a.appendChild(s);
+    var ult = nativos[nativos.length - 1];
+    // espacio en blanco entre íconos como entre los nativos (son inline-flex)
+    ult.parentNode.insertBefore(d.createTextNode(' '), ult.nextSibling);
+    ult.parentNode.insertBefore(a, ult.nextSibling.nextSibling);
+  }
+
   function armar() {
     var f = d.querySelector('footer[data-store="footer"]') || d.querySelector('footer.js-footer');
     if (!f || (' ' + f.className + ' ').indexOf(' blf ') >= 0) return true;
@@ -113,6 +142,7 @@
       if (has(k, '.social-icon')) {
         addClass(k, 'blf-social');
         if (!has(k, '.blf-eb')) k.insertBefore(el('span', 'blf-eb', 'Seguinos'), k.firstChild);
+        sumarLinkedin(k);
       } else if (has(k, '.footer-menu-link')) {
         addClass(k, 'blf-nav');
         // "Wellness Blog" sale de la botonera: más abajo el chip del blog ya
