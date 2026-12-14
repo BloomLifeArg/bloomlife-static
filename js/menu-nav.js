@@ -133,6 +133,7 @@
 
   var CRITICO =
     '.bls{font-family:Inter,system-ui,sans-serif}' +
+    '.bls__velo{position:fixed;opacity:0;pointer-events:none}' +
     '.bls__barra{display:flex;align-items:center;gap:26px;margin:0;padding:0;list-style:none}' +
     '.bls__barra>li{position:relative}' +
     '.bls__n1{display:inline-block;padding:7px 0;border:0;background:none;' +

@@ -41,3 +41,11 @@ html body .rev-stars:not(#bl-f),html body .rev-card .s:not(#bl-f),html body .bl-
 html body .mh-stars:not(#bl-f),html body .bl-cc .estrellas:not(#bl-f),html body .bl-stars:not(#bl-f),
 html body .reviews-score .stars:not(#bl-f),html body .rcard-stars:not(#bl-f),
 html body [data-starlist]:not(#bl-f)::before,html body [data-starlist]:not(#bl-f)::after{color:#F4C54A!important}
+
+/* Anti-parpadeo de las fichas (2026-12-14): la ficha nativa de TN se pinta antes que la interna,
+   que vive en la descripción y se reubica por JS. Se oculta #single-product hasta que:
+   la interna se reubicó (marca data-blbb-relocated), o el seal agrega html.bl-pv en DOMContentLoaded,
+   o pasan 3 s (failsafe por animación, por si falla el JS). */
+.template-product #single-product{opacity:0;animation:blpv 0s 3s forwards}
+.bl-pv #single-product,#single-product:has([data-blbb-relocated]){opacity:1;animation:none}
+@keyframes blpv{to{opacity:1}}
