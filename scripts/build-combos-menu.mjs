@@ -44,7 +44,7 @@ const BASE_PROD = 'https://www.bloomlife.co/productos/';
 
 const MIN_HOME = 4;   // menos que esto en el home = parser roto
 const MIN_SALIDA = 4; // menos que esto tras filtrar = se rellena del ranking
-const MAX_SALIDA = 5; // filas de la columna
+const MAX_SALIDA = 6; // filas de la columna (6 desde 2026-12-14: entra Menopause Balance sin sacar ninguno; el panel queda igual de alto que Shop)
 
 const UA = 'Mozilla/5.0 (compatible; bloomlife-static/1.0; +https://github.com/BloomLifeArg/bloomlife-static)';
 
