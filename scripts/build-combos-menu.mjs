@@ -155,6 +155,18 @@ const main = async () => {
     for (const handle of copy.ranking) await agregar(handle, 'relleno');
   }
 
+  // Pares que van juntos en el menú (sólo el menú; el home conserva su orden):
+  // la versión en cápsulas queda justo debajo de la de gummies. Pedido de Sergio, 2026-12-14.
+  const JUNTOS = [
+    ['combo-bye-bye-anxiety-ashwagandha-melena-de-leon-gummies-56w9q', 'combo-bye-bye-anxiety-suplementacion-por-1-mes'],
+  ];
+  for (const [primero, segundo] of JUNTOS) {
+    const i2 = items.findIndex(x => x.handle === segundo);
+    if (i2 === -1 || !items.some(x => x.handle === primero)) continue;
+    const [mov] = items.splice(i2, 1);
+    items.splice(items.findIndex(x => x.handle === primero) + 1, 0, mov);
+  }
+
   if (items.length < MIN_SALIDA) {
     throw new Error(`Solo ${items.length} combos utilizables incluso tras rellenar del ranking. Revisar data/combos-copy.json.`);
   }
