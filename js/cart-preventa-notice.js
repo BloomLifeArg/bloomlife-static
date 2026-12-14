@@ -22,26 +22,38 @@
 
   /* ── Autoexpiración ──────────────────────────────────────────────────── */
   // Mes 11 = diciembre (los meses de Date van de 0 a 11).
-  var CUTOFF = new Date(2026, 11, 15, 0, 0, 0);
+  var CUTOFF = new Date(2027, 0, 31, 0, 0, 0); // preventa Melena de León Gummies (2026-12-14): entrega a partir del 15/1
   if (new Date() >= CUTOFF) return;
 
-  var FECHA = 'la primera semana de diciembre';
+  var FECHA = 'a partir del 15 de enero';
 
   /* ── Qué ítems arrastran la preventa ─────────────────────────────────── */
 
   // FULL: el ítem entero es Ashwagandha Gummies. No hay "resto del combo" disponible.
-  var FULL = {}; // preventa Ashwagandha Gummies dada de baja el 2026-12-03 (ids previos en git)
+  var FULL = { // preventa Melena de León Gummies, 2026-12-14 (las de Ashwagandha y Melena Cápsulas, en git)
+    237071278: 1, // Melena de León · Foco y Claridad · Gummies
+    268200978: 1  // Melena de León Gummies x3 meses
+  };
 
   // PARCIAL: combos que incluyen Ashwagandha Gummies junto a otros componentes que
   // sí están disponibles. Cruzados contra COMBO_COMPONENTES del proxy (SKU
   // ASHWAGANDHAGUMMIES), no contra el nombre del producto.
-  var PARCIAL = {}; // preventa Ashwagandha Gummies dada de baja el 2026-12-03 (ids previos en git)
+  var PARCIAL = { // combos con Melena de León Gummies (SKU MELG), publicados y no dados de baja
+    294591691: 1, // Clarity & Defense
+    305609431: 1, // Bye Bye Anxiety Gummies
+    332298698: 1, // Clear Mind
+    339648634: 1, // Glow your Mind
+    342427990: 1, // Radiance & Mind
+    357970722: 1, // Menopause Balance
+    367680829: 1, // Beauty & Focus
+    370942354: 1  // Ultimate Glow Balance
+  };
 
   // Melena de León CÁPSULAS (2026-11-16). Cruzado por SKU (MELENACAPSULAS / MELC…).
   // Fuera: All Day Mix (lleva Cordyceps, dado de baja) y los combos ocultos.
   var FULL_MELC = {}; // preventa Melena de León Cápsulas dada de baja el 2026-12-04 (ids previos en git)
   var PARCIAL_MELC = {}; // preventa Melena de León Cápsulas dada de baja el 2026-12-04 (ids previos en git)
-  var ASHG = 'Ashwagandha Gummies', MELC = 'Melena de León Cápsulas';
+  var ASHG = 'Melena de León Gummies', MELC = 'Melena de León Cápsulas'; // ASHG = el producto de FULL/PARCIAL (hoy Melena Gummies)
 
   // Red de seguridad por si TN cambiara el `data-store`: el handle del producto
   // individual, que viaja en el href de la línea.
@@ -265,6 +277,11 @@
     'combo-ultimate-glow-balance-gummies': 370942354,
     'combo-calm-glow-tremella-ashwagandha-reishi-gummies': 380224437,
     'melena-de-leon-claridad-mental-capsulas': 221344275,
+    'melena-de-leon-claridad-mental-gummies': 237071278,
+    'combo-brain-health-gummies-suplementacion-por-3-meses': 268200978,
+    'comboclarityanddefense': 294591691,
+    'combo-beauty-focus-tremella-melena-de-leon-gummies': 367680829,
+    'radiance-mind-combo-1y7mt': 342427990,
     'combo-brain-health-capsulas-suplementacion-por-3-meses': 286700321,
     'combo-bye-bye-anxiety-suplementacion-por-1-mes': 279852999,
     'ultimate-balance-mix-ashwagandha-reishi-cordyceps-melena-de-leon-gummies-copia-8qbws': 356749974
