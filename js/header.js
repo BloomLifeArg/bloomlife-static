@@ -344,10 +344,17 @@
     var link = banner.querySelector('.js-acknowledge-cookies');
     if (!link) return;
     var y0 = window.pageYOffset || 0, listo = false;
+    function yaAceptado() {
+      /* Si el cartel ya esta aceptado u oculto no hay nada que cerrar: clickear igual el link
+         hacia que Clarity registrara un "Entendido" falso en cada pagina de la sesion. */
+      if (/(?:^|;\s*)cookie_consent=1(?:;|$)/.test(d.cookie)) return true;
+      return window.getComputedStyle(banner).display === 'none';
+    }
     function cerrar() {
       if (listo) return;
       listo = true;
       window.removeEventListener('scroll', onScroll);
+      if (yaAceptado()) return;
       banner.classList.add('blh-ck-out');
       setTimeout(function () { try { link.click(); } catch (e) {} }, 260);
     }
